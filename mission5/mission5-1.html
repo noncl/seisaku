@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <title>ポケモン情報</title>
+  <style>
+    #searchArea {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    #pokemonName {
+      flex: 1;
+      max-width: 300px;
+      padding: 6px;
+      font-size: 16px;
+    }
+    #searchBtn {
+      padding: 6px 12px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>ポケモン情報</h1>
+  <div id="searchArea">
+    <input type="text" id="pokemonName" placeholder="ポケモン名" />
+    <button id="searchBtn">検索</button>
+  </div>
+  <p>※ ポケモン名は英語で入力してください（例: pikachu, ditto）</p>
+  <div id="result"></div>
+
+  <script src="mission5-1.js"></script>
+</body>
+</html>
